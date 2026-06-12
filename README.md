@@ -125,4 +125,4 @@ streamlit run app.py
 ---
 
 ## 👨‍💻 Author
-**[Your Name]** | B.Tech — JGEC | Research Intern — IIT JSR
+**aAditya Kumar Shaw** | B.Tech — JGEC | Research Intern — IIT JSR
